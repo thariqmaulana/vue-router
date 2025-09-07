@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Product1",
+    "price": 150
+  },
+  {
+    "id": 2,
+    "name": "Product2",
+    "price": 250
+  },
+  {
+    "id": 3,
+    "name": "Product3",
+    "price": 320
+  },
+  {
+    "id": 4,
+    "name": "Product 4",
+    "price": 480
+  },
+  {
+    "id": 5,
+    "name": "Product 5",
+    "price": 550
+  },
+  {
+    "id": 6,
+    "name": "Product 6",
+    "price": 670
+  },
+  {
+    "id": 7,
+    "name": "Product 7",
+    "price": 780
+  },
+  {
+    "id": 8,
+    "name": "Product 8",
+    "price": 890
+  },
+  {
+    "id": 9,
+    "name": "Product 9",
+    "price": 920
+  },
+  {
+    "id": 10,
+    "name": "Product 10",
+    "price": 1000
+  }
+]
